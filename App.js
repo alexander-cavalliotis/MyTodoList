@@ -9,13 +9,13 @@ export default function App() {
         <Text style={styles.title}>My Todo List</Text>
         <View style={styles.border}></View>
         <View style={styles.todoItem}>
-          <Text style={styles.todoText}>Buy milk</Text>
+          <Text style={styles.todoText}>Do Milestone one</Text>
         </View>
         <View style={styles.todoItem}>
-          <Text style={styles.todoText}>Buy eggs</Text>
+          <Text style={styles.todoText}>Do Milestone two</Text>
         </View>
         <View style={styles.todoItem}>
-          <Text style={styles.todoText}>Buy bread</Text>
+          <Text style={styles.todoText}>Do Milestone three</Text>
         </View>
       </View>
 
@@ -33,7 +33,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: 'white',
+    backgroundColor: '#f5f0ff',
   },
  content: {
   flex: 1, 
@@ -59,27 +59,31 @@ const styles = StyleSheet.create({
     marginTop: 20,      
   },
   todoItem: {
-    backgroundColor: '#ADD8E6',
+    backgroundColor: '#e5c7f2',
     padding: 14,
     marginHorizontal: 16,
     marginBottom: 20,    
     marginTop: 5,
     borderRadius: 6,
+    borderWidth:2,
+    borderColor:'black'
   },
   todoText: {
     fontSize: 20,
     color: 'black',
   },
   button: {
-    backgroundColor: '#1cb8eb',
+    backgroundColor: '#FFFDD0',
     padding: 15,
     marginHorizontal: 16,
     alignItems: 'center',
     borderRadius: 6,
+    borderWidth:2,
+    borderColor:'black'
   },
   buttonText: {
     fontSize: 20,
-    color: 'white',
+    color: 'black',
     fontWeight: 'bold',
   },
  footer: {
