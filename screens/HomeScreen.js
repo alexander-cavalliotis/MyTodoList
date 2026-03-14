@@ -1,39 +1,54 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View, TouchableOpacity } from 'react-native';
-import { Image } from 'react-native';
+import React, { useState } from 'react';
+import { StyleSheet, Text, View, TouchableOpacity, Image } from 'react-native';
 
 export default function HomeScreen({ navigation }) {
+const [color1, setColor1] = useState('#e5c7f2');
+  const [color2, setColor2] = useState('#e5c7f2');
+  const [color3, setColor3] = useState('#e5c7f2');
+
   return (
     <View style={styles.container}>
-
       <View style={styles.content}>
         <Text style={styles.title}>My Todo List</Text>
         <View style={styles.border}></View>
-        <View style={styles.todoItem}>
-          <Text style={styles.todoText}>Do Milestone one</Text>
-	 <Image source = {require('./images/pencil.png')} style = {styles.iconPencil} />
-        </View>
-        <View style={styles.todoItem}>
-          <Text style={styles.todoText}>Do Milestone two</Text>
-         <Image source = {require('./images/pencil.png')} style = {styles.iconPencil} />
-        </View>
-        <View style={styles.todoItem}>
-          <Text style={styles.todoText}>Do Milestone three</Text>
-          <Image source = {require('./images/pencil.png')} style = {styles.iconPencil} />
-        </View>
-      </View>
 
+        <TouchableOpacity
+          style={[styles.todoItem, {backgroundColor: color1}]}
+          onPress={() => setColor1(color1 === '#e5c7f2' ? '#ADD8E6' : '#e5c7f2')}
+        >
+          <Text style={styles.todoText}>Do Milestone one</Text>
+          <Image source={require('./images/pencil.png')} style={styles.iconPencil} />
+        </TouchableOpacity>
+
+        <TouchableOpacity
+          style={[styles.todoItem, {backgroundColor: color2}]}
+          onPress={() => setColor2(color2 === '#e5c7f2' ? '#ADD8E6' : '#e5c7f2')}
+        >
+          <Text style={styles.todoText}>Do Milestone two</Text>
+          <Image source={require('./images/pencil.png')} style={styles.iconPencil} />
+        </TouchableOpacity>
+
+        <TouchableOpacity
+          style={[styles.todoItem, {backgroundColor: color3}]}
+          onPress={() => setColor3(color3 === '#e5c7f2' ? '#ADD8E6' : '#e5c7f2')}
+        >
+          <Text style={styles.todoText}>Do Milestone three</Text>
+          <Image source={require('./images/pencil.png')} style={styles.iconPencil} />
+        </TouchableOpacity>
+
+      </View>
       <View style={styles.footer}>
         <View style={styles.border_one}></View>
-	<TouchableOpacity style={styles.button} onPress={() => navigation.navigate('AddTodo')}>
-	<Image source = {require('./images/plus.png')} style = {styles.icon} />
-  	 <Text style={styles.buttonText}>ADD NEW TODO</Text>
-	</TouchableOpacity>
+        <TouchableOpacity style={styles.button} onPress={() => navigation.navigate('AddTodo')}>
+          <Image source={require('./images/plus.png')} style={styles.icon} />
+          <Text style={styles.buttonText}>ADD NEW TODO</Text>
+        </TouchableOpacity>
       </View>
-
     </View>
   );
 }
+
 
 const styles = StyleSheet.create({
   container: {
