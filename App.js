@@ -1,7 +1,7 @@
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import HomeScreen from './screens/HomeScreen';
-import AddTodoScreen from './screens/AddTodoScreen';
+import HomeScreen from './src/screens/HomeScreen';
+import AddTodoScreen from './src/screens/AddTodoScreen';
 
 const Stack = createNativeStackNavigator();
 
