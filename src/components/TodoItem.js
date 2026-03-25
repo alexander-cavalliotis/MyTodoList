@@ -33,13 +33,13 @@ export default function TodoItem({ todo, onFinish, onDelete }) {
 
             {!todo.finished && (
               <TouchableOpacity style={styles.tickBtn} onPress={() => onFinish(todo.id)}>
-                <Text style={styles.tickText}>✓</Text>
+                <Text style={styles.tickText}>✔</Text>
               </TouchableOpacity>
             )}
 
             {/* Red delete */}
             <TouchableOpacity style={styles.deleteBtn} onPress={() => onDelete(todo.id)}>
-              <Text style={styles.deleteText}>✕</Text>
+              <Text style={styles.deleteText}>𝚾</Text>
             </TouchableOpacity>
 
           </View>
